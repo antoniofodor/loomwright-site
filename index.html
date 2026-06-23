@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Loomwright — automated print-on-demand listing management</title>
+    <meta
+      name="description"
+      content="Loomwright is a private seller tool that creates and manages print-on-demand product listings across its owner's own Etsy shops and syncs fulfillment through Printify."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">Loomwright</div>
+      <h1>Original print-on-demand designs, listed and fulfilled automatically.</h1>
+      <p class="lead">
+        Loomwright is a private seller tool. It helps its owner research design ideas,
+        generate original artwork, publish product listings, and fulfill orders across
+        their own Etsy shops — no manual copy-paste, no third-party sellers.
+      </p>
+    </header>
+
+    <main>
+      <h2>What it does</h2>
+      <p>
+        Loomwright operates the owner's own print-on-demand shops from one place. It is
+        not a marketplace, not a multi-seller platform, and is not offered to other
+        sellers — it manages only shops owned and controlled by its operator. End to
+        end, it:
+      </p>
+      <ol class="steps">
+        <li>Researches design themes and trends, screening each idea for trademark and copyright risk.</li>
+        <li>Generates <strong>original</strong> artwork from those approved ideas.</li>
+        <li>Creates product listings (with printed mockups) on the owner's connected Etsy shops.</li>
+        <li>Routes incoming orders to a print provider (Printify) for production and shipping.</li>
+      </ol>
+
+      <h2>How it uses the Etsy API</h2>
+      <div class="card">
+        <p>
+          Loomwright uses the Etsy Open API v3 solely to manage the owner's own shops —
+          for example to create and update the owner's listings and to read the owner's
+          own orders for fulfillment status. It does not access, aggregate, or act on
+          behalf of any other seller's shop.
+        </p>
+        <p class="muted">
+          Loomwright uses the Etsy API in compliance with
+          <a href="https://www.etsy.com/legal/api/" rel="noopener" target="_blank"
+            >Etsy's API Terms of Use</a
+          >
+          and applicable Etsy policies.
+        </p>
+      </div>
+
+      <h2>Originality &amp; intellectual property</h2>
+      <p>
+        Designs are generated to be original. Ideas are automatically screened for
+        trademark and copyright risk before any artwork is produced, and high-risk ideas
+        are rejected or held for manual review. Loomwright does not reproduce
+        third-party trademarks, copyrighted characters, or protected brand assets.
+      </p>
+
+      <h2>Privacy</h2>
+      <p>
+        See our <a href="privacy.html">Privacy Policy</a> for what data is accessed, how
+        it is stored, and how to make a data request.
+      </p>
+    </main>
+
+    <footer>
+      <p>
+        Contact:
+        <a href="mailto:newageclothingsupport@gmail.com">newageclothingsupport@gmail.com</a>
+      </p>
+      <p>© <span id="year"></span> Loomwright. All rights reserved.</p>
+      <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+      </script>
+    </footer>
+  </body>
+</html>

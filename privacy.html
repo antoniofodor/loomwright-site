@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — Loomwright</title>
+    <meta name="description" content="Privacy policy for Loomwright." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand"><a href="index.html" style="color: inherit; text-decoration: none">Loomwright</a></div>
+      <h1>Privacy Policy</h1>
+      <p class="lead">Last updated: <span id="updated">2026</span></p>
+    </header>
+
+    <main>
+      <p>
+        Loomwright ("we", "the app") is a private tool used by its owner to operate their
+        own print-on-demand shops. This policy explains what data the app accesses and
+        how it is handled. The app is not offered to third parties and does not process
+        data on behalf of other sellers or their customers beyond what is required to
+        fulfill the owner's own orders.
+      </p>
+
+      <h2>Data we access</h2>
+      <ul>
+        <li>
+          <strong>Etsy shop data (via the Etsy Open API v3):</strong> the owner's own
+          shop profiles, the owner's listings, and the owner's order/transaction details
+          needed to fulfill purchases (such as items ordered and the shipping address
+          required for delivery).
+        </li>
+        <li>
+          <strong>Fulfillment data:</strong> order and shipping details are shared with
+          the print provider (Printify) strictly to produce and ship the ordered items.
+        </li>
+        <li>
+          <strong>Generated assets:</strong> artwork and listing content created by the
+          app for the owner's shops.
+        </li>
+      </ul>
+
+      <h2>How we use data</h2>
+      <p>
+        Data is used only to create and manage the owner's listings and to fulfill the
+        owner's orders. We do not sell data, do not use buyer personal information for
+        advertising, and do not share data with anyone other than the service providers
+        required to operate the shops (Etsy and the print provider).
+      </p>
+
+      <h2>Data storage &amp; security</h2>
+      <p>
+        Data is stored in access-controlled systems and transmitted over encrypted
+        (HTTPS/TLS) connections. API credentials are kept in a secrets manager and are
+        never exposed in client-side code. Buyer personal information (such as shipping
+        addresses) is retained only as long as needed to fulfill and support the related
+        order, after which it is deleted in line with Etsy's requirements.
+      </p>
+
+      <h2>Third-party services</h2>
+      <ul>
+        <li><a href="https://www.etsy.com/legal/privacy/" rel="noopener" target="_blank">Etsy</a> — marketplace and order source.</li>
+        <li><a href="https://printify.com/privacy/" rel="noopener" target="_blank">Printify</a> — print and fulfillment provider.</li>
+      </ul>
+
+      <h2>Compliance</h2>
+      <p>
+        The app accesses and uses the Etsy API in accordance with
+        <a href="https://www.etsy.com/legal/api/" rel="noopener" target="_blank">Etsy's API Terms of Use</a>
+        and Etsy's privacy and seller policies.
+      </p>
+
+      <h2>Data requests &amp; contact</h2>
+      <p>
+        To ask what data we hold, or to request deletion, contact
+        <a href="mailto:newageclothingsupport@gmail.com">newageclothingsupport@gmail.com</a>.
+      </p>
+    </main>
+
+    <footer>
+      <p><a href="index.html">← Back to home</a></p>
+      <p>© <span id="year"></span> Loomwright. All rights reserved.</p>
+      <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+        document.getElementById("updated").textContent = new Date().getFullYear();
+      </script>
+    </footer>
+  </body>
+</html>
